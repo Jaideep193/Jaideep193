@@ -145,7 +145,7 @@ Open to opportunities in: AI/ML Engineering • Full-Stack Development • Cloud
 
 ### 📁 **[Java](https://github.com/Jaideep193/Java)**
 ![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=java&logoColor=white) ![Console Application](https://img.shields.io/badge/console%20application-E67E22?style=flat-square) ![Data Persistence](https://img.shields.io/badge/data%20persistence-F1C40F?style=flat-square) ![Ecommerce](https://img.shields.io/badge/ecommerce-2ECC71?style=flat-square) ![Java](https://img.shields.io/badge/java-1ABC9C?style=flat-square) ![Mvc](https://img.shields.io/badge/mvc-3498DB?style=flat-square)
-![Stars](https://img.shields.io/badge/Stars-3-82E0AA?style=flat-square&logo=star) ![Updated](https://img.shields.io/badge/Updated-2026--06--17-82E0AA?style=flat-square)
+![Stars](https://img.shields.io/badge/Stars-4-82E0AA?style=flat-square&logo=star) ![Updated](https://img.shields.io/badge/Updated-2026--06--17-82E0AA?style=flat-square)
 
 > Full-stack console-based Java E-commerce application with MVC architecture, PBKDF2 password hashing, shopping cart, order management, and file-based persistence Welcome to the Java Learning Repository! This repository is dedicated to learning and mastering Java programming from basics to advanced concepts. 🚀 Data Structures & Algorithms Object-Oriented Programming (OOP) Java Development Kit (JDK) 8 or higher IDE: IntelliJ IDEA, Eclipse, or VS Code Basic programming knowledge (optional) Set up your IDE and start learning! If you find any issues or have improvements: This project is open source and available under the MIT License.
 
